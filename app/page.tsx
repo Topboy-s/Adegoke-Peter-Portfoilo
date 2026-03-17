@@ -21,8 +21,8 @@ export default function Home() {
       </div>
       <div className="reveal-up-delay relative mx-auto w-full max-w-sm">
         <Image
-          src="/profile-placeholder.svg"
-          alt="Adegoke Peter profile placeholder"
+          src="/my picture.jpeg"
+          alt="Adegoke Peter"
           width={500}
           height={500}
           className="w-full rounded-3xl border border-blue-300/20 bg-slate-900/60 p-3 shadow-2xl shadow-blue-950/40"
