@@ -10,13 +10,6 @@
   --brand-strong: #2563eb;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-sora);
-  --font-mono: var(--font-jetbrains-mono);
-}
-
 body {
   min-height: 100vh;
   background:
