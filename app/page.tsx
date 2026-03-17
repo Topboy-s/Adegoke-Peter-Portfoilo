@@ -21,7 +21,7 @@ export default function Home() {
       </div>
       <div className="reveal-up-delay relative mx-auto w-full max-w-sm">
         <Image
-          src="/my picture.jpeg"
+          src="/my-picture.jpeg"
           alt="Adegoke Peter"
           width={500}
           height={500}
