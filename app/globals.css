@@ -12,28 +12,14 @@
 
 body {
   min-height: 100vh;
-  background:
-    radial-gradient(circle at 10% 0%, rgba(37, 99, 235, 0.35), transparent 38%),
-    radial-gradient(circle at 90% 20%, rgba(59, 130, 246, 0.18), transparent 30%),
-    linear-gradient(155deg, #040813 0%, #06102a 50%, #081731 100%);
+  background: linear-gradient(155deg, #040813 0%, #06102a 50%, #081731 100%);
   color: var(--foreground);
   font-family: var(--font-sora), sans-serif;
 }
 
 .site-shell {
   position: relative;
-}
-
-.site-shell::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  background-image: linear-gradient(rgba(166, 180, 212, 0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(166, 180, 212, 0.06) 1px, transparent 1px);
-  background-size: 42px 42px;
-  mask-image: radial-gradient(circle at center, black 45%, transparent 100%);
-  z-index: -1;
+  min-height: 100vh;
 }
 
 .logo {

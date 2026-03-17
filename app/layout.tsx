@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { JetBrains_Mono, Sora } from "next/font/google";
+import CryptoBackground from "./components/CryptoBackground";
 import "./globals.css";
 
 const sora = Sora({
@@ -26,7 +27,8 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${sora.variable} ${jetBrainsMono.variable} antialiased`}>
-        <div className="site-shell">
+        <CryptoBackground />
+        <div className="site-shell relative z-10">
           <header className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-6 md:px-10">
             <Link href="/" className="logo" aria-label="Go to home page">
               Adegoke Peter
